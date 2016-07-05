@@ -1,5 +1,6 @@
 Welcome to IRob's C++ course!
 This wiki will contain all the information on the weakly tasks.
+
 The first week's tasklist is meant to be a survey if some basics needs to be clarified. According to this, do the tasks you feel confident about, and read a little bit into where you don't. We will talk about possible solutions in the lab.
 
 # One main function codes
