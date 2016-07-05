@@ -33,7 +33,7 @@ _Notes: If you don't really know which functions should be separated, here are s
 * Separate the exit or run again choice
 
 # Object oriented programming
-Let's make this thing a reusable product. To achieve this you need to create an object which does the work. And the main function should only just contain the function calls to this object. I won't give many hints on how to do this, only requirements:
+Let's make this thing a reusable product. To achieve this you need to create an object which does the work. The main function should only contain function calls to this object. I won't give many hints on how to do this, only requirements:
 * Separate declarations from implementation (e.g.: use .hpp and .cpp files)
 * For the make system use cmake (https://cmake.org)
 
