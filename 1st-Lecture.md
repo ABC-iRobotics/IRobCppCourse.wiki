@@ -10,7 +10,7 @@ This file contains only one function:
 
 Using the input parameters write a simple function which takes the edges of a cube or a brick. If there's onlly one parameter it's a cube, if there's 3 it's a brick. 
 * Calculate the surface and volume of these 3D shapes.
-* Handle if the input has the wrong number of parameters or if it's a wrong input (not only letters, but numbers etc.)
+* Handle if the input has the wrong number of parameters or if it's a wrong input (not only numbers, but letters etc.)
 * To make it simple only positive integers are accepted as correct input
 * Build it using command line
 
@@ -38,4 +38,3 @@ Let's make this thing a reusable product. To achieve this you need to create an 
 * For the make system use cmake (https://cmake.org)
 
 _Notes: If you had never used cmake before, check out the cmake tutorials first: https://cmake.org/cmake-tutorial/_
-
