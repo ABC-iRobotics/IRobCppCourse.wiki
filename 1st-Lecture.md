@@ -27,11 +27,14 @@ Using the input parameters write a simple function which takes the edges of a cu
 * Calculate the surface and volume of these 3D shapes.
 * Handle if the input has the wrong number of parameters or if it's a wrong input (not only numbers, but letters etc.)
 * To make it simple only positive integers are accepted as correct input
+* Write the code in a command line editor. I suggest using Vim.   
 * Build it using command line
 
 _References:_
 * On the main function: http://en.cppreference.com/w/cpp/language/main_function
 * On how to convert strings into numbers: http://www.cplusplus.com/reference/sstream/stringstream/
+
+_Notes: Once you get used to it vim is really fast. It is a great tool to quickly modify some lines in your code, and to write short scripts. All the linux distributions have Vi installed. Vi is the base system of vim. Vim has some nice features compared to Vi but the concepts and most of the commands are the same. If you have never used vim I suggest starting with just writing "vimtutor" into the command line. If you don't have vim installed just write "sudo apt-get install vim" into the command line._
 
 # Separating functions
 Ok, so that was nasty... right? 
