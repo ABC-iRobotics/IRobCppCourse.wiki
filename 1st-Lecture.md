@@ -3,6 +3,8 @@ This wiki will contain all the information on the weakly tasks.
 
 The first week's tasklist is meant to be a survey if some basics needs to be clarified. According to this, do the tasks you feel confident about, and read a little bit into where you don't. We will talk about possible solutions in the lab.
 
+C++ is mostly cross platform, and it will probably work on any operating system. I test out the codes and references on Ubuntu 14.04 with a gcc compiler though, so it might worth it to stick with that for the time of the course.
+
 # Background
 Before we get going it's important that you know how C++ compilers work. If you are not comfortable with the words "Compiling" and "Linking" (in the C++ aspect of course) please check the following links.
 + http://www.cprogramming.com/compilingandlinking.html
@@ -48,5 +50,9 @@ _Notes: If you don't really know which functions should be separated, here are s
 # Object oriented programming
 Let's make this thing a reusable product. To achieve this you need to create an object which does the work. The main function should only contain function calls to this object. I won't give many hints on how to do this, only requirements:
 * Separate declarations from implementation (e.g.: use .hpp and .cpp files)
-* We are still using command line compiling, but as a peek to the next lectures you can check out cmake (https://cmake.org https://cmake.org/cmake-tutorial/)
+* Compile the code (all 3 files) into an executable.
+* Create a static library from the object, and compile by linking the precompiled object.
+* Create a dynamic library from the object, and compile by linking the precompiled object.
+
+_Note: We are still using command line compiling, but if you finished with that task and are interested for more you can take a peek to the next lectures material by lloking at cmake (https://cmake.org and https://cmake.org/cmake-tutorial/)_
 
