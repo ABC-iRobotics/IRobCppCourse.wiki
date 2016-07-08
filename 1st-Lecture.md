@@ -3,6 +3,18 @@ This wiki will contain all the information on the weakly tasks.
 
 The first week's tasklist is meant to be a survey if some basics needs to be clarified. According to this, do the tasks you feel confident about, and read a little bit into where you don't. We will talk about possible solutions in the lab.
 
+# Background
+Before we get going it's important that you know how C++ compilers work. If you are not comfortable with the words "Compiling" and "Linking" (in the C++ aspect of course) please check the following links.
++ http://www.cprogramming.com/compilingandlinking.html
++ http://edn.embarcadero.com/kr/article/29930
++ http://cs.ucsb.edu/~koc/cs32/docx/mem2.pdf
+
+On these links you can also find information on static and dynamic linking. These are inmportant concepts. You'll find that syntax errors are the easiest to correct when linker problems can cause some serious hedaches. 
+
+If you finished reading the material on the previous links, try to answer these questions.
++ How do we get from source code to executables? Where do the compiling and linking phases happen?
++ What is a static library? What is a dynamic library? (and what are the advantages of both?)
+
 # One main function codes
 Write a program which contains only one file: main.cpp 
 This file contains only one function:
@@ -36,6 +48,5 @@ _Notes: If you don't really know which functions should be separated, here are s
 # Object oriented programming
 Let's make this thing a reusable product. To achieve this you need to create an object which does the work. The main function should only contain function calls to this object. I won't give many hints on how to do this, only requirements:
 * Separate declarations from implementation (e.g.: use .hpp and .cpp files)
-* For the make system use cmake (https://cmake.org)
+* We are still using command line compiling, but as a peek to the next lectures you can check out cmake (https://cmake.org https://cmake.org/cmake-tutorial/)
 
-_Notes: If you had never used cmake before, check out the cmake tutorials first: https://cmake.org/cmake-tutorial/_
