@@ -38,7 +38,7 @@ _Notes: Once you get used to it vim is really fast. It is a great tool to quickl
 
 # Separating functions
 Ok, so that was nasty... right? 
-Let's modify this code by separating some functions. We're still only working in the one main function, but now we declare  few functions to organize our code. There are two ways of doing this: You can declare the function first and explain it in the file somewhere else, or you can explain it right there. 
+Let's modify this code by separating some functions. We're still only working in the one main.cpp file, but now we declare  few functions to organize our code. There are two ways of doing this: You can declare the function first and explain it in the file somewhere else, or you can explain it right there. 
 * Try using both solutions. 
 * What happens if you declare and implement the function after the main()? 
 * What are the advantages?
