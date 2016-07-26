@@ -14,7 +14,8 @@ Before we get going it's important that you know how C++ compilers work. If you 
 On these links you can also find information on static and dynamic linking. These are inmportant concepts. You'll find that syntax errors are the easiest to correct when linker problems can cause some serious hedaches. 
 
 If you finished reading the material on the previous links, try to answer these questions.
-+ How do we get from source code to executables? Where do the compiling and linking phases happen?
++ How do we get from source code to executables? 
++ Where do the compiling and linking phases happen?
 + What is a static library? What is a dynamic library? (and what are the advantages of both?)
 
 # One main function codes
@@ -28,7 +29,7 @@ Using the input parameters write a simple function which takes the edges of a cu
 * Handle if the input has the wrong number of parameters or if it's a wrong input (not only numbers, but letters etc.)
 * To make it simple only positive integers are accepted as correct input
 * Write the code in a command line editor. I suggest using Vim.   
-* Build it using command line (Unix: gcc Windiws: MinGW or nmake)
+* Build it using command line (Unix: gcc, Windiws: MinGW or nmake)
 
 _References:_
 * On the main function: http://en.cppreference.com/w/cpp/language/main_function
