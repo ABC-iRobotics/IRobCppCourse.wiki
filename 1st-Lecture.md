@@ -11,6 +11,9 @@ Before we get going it's important that you know how C++ compilers work. If you 
 + http://edn.embarcadero.com/kr/article/29930
 + http://cs.ucsb.edu/~koc/cs32/docx/mem2.pdf
 
+Command line compiler for Windows: http://www.mingw.org/
+You can also use nmake from command line.
+
 On these links you can also find information on static and dynamic linking. These are inmportant concepts. You'll find that syntax errors are the easiest to correct when linker problems can cause some serious hedaches. 
 
 If you finished reading the material on the previous links, try to answer these questions.
