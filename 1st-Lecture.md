@@ -29,7 +29,7 @@ Using the input parameters write a simple function which takes the edges of a cu
 * Handle if the input has the wrong number of parameters or if it's a wrong input (not only numbers, but letters etc.)
 * To make it simple only positive integers are accepted as correct input
 * Write the code in a command line editor. I suggest using Vim.   
-* Build it using command line (Unix: gcc, Windiws: MinGW or nmake)
+* Build it using command line (Unix: gcc, Windows: MinGW or nmake)
 
 _References:_
 * On the main function: http://en.cppreference.com/w/cpp/language/main_function
