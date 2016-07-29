@@ -58,5 +58,6 @@ Let's make this thing a reusable product. To achieve this you need to create an 
 * Create a static library from the object, and compile by linking the precompiled object.
 * Create a dynamic library from the object, and compile by linking the precompiled object.
 
-_Note: We are still using command line compiling, but if you finished with that task and are interested for more you can take a peek to the next lectures material by lloking at cmake (https://cmake.org and https://cmake.org/cmake-tutorial/)_
+_Help: http://www.adp-gmbh.ch/cpp/gcc/create_lib.html_
 
+_Note: We are still using command line compiling, but if you finished with that task and are interested for more you can take a peek to the next lectures material by lloking at cmake (https://cmake.org and https://cmake.org/cmake-tutorial/)_
