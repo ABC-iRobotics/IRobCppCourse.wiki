@@ -4,3 +4,5 @@
     void funcion(){} // functions
     struct myStruct(){}; //classes and structs
 
+# Memory allocation
+http://www.learncpp.com/cpp-tutorial/79-the-stack-and-the-heap/
